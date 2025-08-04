@@ -1,0 +1,7 @@
+speechbrain
+torchaudio
+numpy
+scikit-learn
+joblib
+sounddevice
+pydub
